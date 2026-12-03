@@ -1,9 +1,3 @@
-# Cc公益服
-DOMAIN-SUFFIX,coemn.com
-DOMAIN-SUFFIX,ccemby.tk
-DOMAIN-SUFFIX,carryz.net
-IP-CIDR,129.150.48.48/24,no-resolve
-
 # DES
 DOMAIN-SUFFIX,emby.kiyoginn.ml
 IP-CIDR,193.141.60.8/24,no-resolve
@@ -21,9 +15,6 @@ DOMAIN-SUFFIX,233778.xyz
 
 # Nyaemby
 DOMAIN-SUFFIX,bangumi.ca
-
-# Odyssey+
-DOMAIN-SUFFIX, odysseyplus.site
 
 # Paul
 DOMAIN-SUFFIX,imetyou.top
